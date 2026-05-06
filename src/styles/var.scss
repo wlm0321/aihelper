@@ -1,0 +1,9 @@
+/* global css variable */
+$font-wold-color:#484848;
+// $primary-default-color:#409eff; // 默认色 不可变
+$primary-color:  var(--el-color-primary); //主题色 可变
+$primary-hover-color: #0063CE ; //hover 高亮
+$border-default-color:#DBDBDB;
+$color-mediuum-grey:#666666;
+$color-high-grey:#999999;
+$color-light-grey:#dcdcdc
